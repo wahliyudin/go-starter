@@ -1,0 +1,29 @@
+# Binaries
+/bin/
+
+# Build output
+/tmp/
+
+# Go work
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.cover
+
+# Coverage
+coverage.out
+
+# Dependencies
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# Local environment files
+.env*
+!.env.example
